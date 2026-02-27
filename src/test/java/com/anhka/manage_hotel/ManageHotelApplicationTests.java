@@ -1,4 +1,4 @@
-package com.anhka.Manage_Hotel;
+package com.anhka.manage_hotel;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.anhka.Manage_Hotel;
+package com.anhka.manage_hotel;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
